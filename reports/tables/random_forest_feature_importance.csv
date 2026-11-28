@@ -1,276 +1,273 @@
 Feature,Importance
-remainder__Price_Lag_1,0.18606301935470065
-remainder__Price_Rolling_Mean_3,0.16748010468598057
-remainder__Price_Lag_12,0.11362080036264684
-remainder__Price_Lag_3,0.11197384729219323
-remainder__Price_Rolling_Mean_12,0.0971350638688608
-remainder__Price_Lag_6,0.09007819301031046
-remainder__Price_Rolling_Mean_6,0.09006268819938552
-categorical__Category_Cereals,0.017350339706531128
-"categorical__Commodity_FRESH SHRIMP, SUGPO, MEDIUM, 1 KG",0.014644074500855886
-categorical__Category_Livestock,0.014273117896334281
-categorical__Category_Fruit and Vegetables,0.012195217278063357
-categorical__Category_Fish,0.01178017391758304
-remainder__Price_Volatility_3m,0.009814483275415573
-remainder__Price_Change,0.0075820878968813465
-"categorical__Commodity_FRESH CRABS, ALIMANGO, MEDIUM, 1 KG",0.006975964009332378
-"categorical__Commodity_FRESH EGG, CHICKEN, MEDIUM, 1 PC",0.003997796580644377
-remainder__Price_Change_Percent,0.0038927974982532515
-"categorical__Commodity_FRESH BEEF, PURE MEAT, 1 KG",0.0036767857849992636
-categorical__Category_Condiments,0.0024880888115101766
-"categorical__Commodity_RICE, WELL-MILLED, 1 KG",0.00248105131196224
-categorical__Category_Poultry,0.0023915375552353416
-"categorical__Commodity_SQUASH, 1 KG",0.002057148616117878
-"categorical__Commodity_FRESH CRABS, ALIMASAG, MEDIUM, 1 KG",0.0017725730293644212
-"categorical__Commodity_FRESH BEEF, MEAT WITH BONES, 1 KG",0.0017525342870561384
-"categorical__Commodity_CHAYOTE, 1 KG",0.001704903389681155
-"categorical__Commodity_RICE, REGULAR-MILLED, 1 KG",0.0016839783676743834
-"categorical__Commodity_FRESH SHRIMP, SUAJE, MEDIUM, 1 KG",0.0012850223908359238
-"categorical__Commodity_FRESH PORK, LIEMPO, 1 KG",0.0012688665173354778
-remainder__Year,0.0010059542239646536
-"categorical__Commodity_EGGPLANT, LONG, PURPLE, 1 KG",0.0008979634551698242
-"categorical__Commodity_RICE, SPECIAL, 1 KG",0.0008279849984560518
-"categorical__Commodity_FRESH FISH, GROUPER, LAPU-LAPU, MEDIUM, 1 KG",0.000781252642984161
-"categorical__Commodity_FRESH PORK, KASIM, 1 KG",0.0007684604719862199
-"categorical__Commodity_CUCUMBER (PIPINO), 1 KG",0.0007309725357542286
-"categorical__Commodity_TOMATO, 1 KG",0.0007010528435382979
-"categorical__Commodity_FRESH FISH, MILKFISH, BANGUS, MEDIUM, 1 KG",0.0006948444336346291
-"categorical__Commodity_FRESH PORK, MEAT WITH BONES, 1 KG",0.000582759519766102
-"categorical__Commodity_FRESH CHICKEN, FULLY DRESSED, BROILER, 1 KG",0.0005752601443344323
-categorical__Region_III - Central Luzon,0.0005093865156765877
-"categorical__Commodity_BITTER GOURD (AMPALAYA), FRUIT, 1 KG",0.00048454046646084195
-"categorical__Commodity_EDIBLE OFFAL, LIVER, PORK, 1 KG",0.0003824686320886922
-"categorical__Commodity_FRESH SHELLS, TAHONG, 1 KG",0.0003762728875813795
-"categorical__Commodity_WHOLE CORN ON THE COB, SWEET CORN, 1 KG",0.00037500477903395184
-remainder__Month,0.00037379304483803317
-"categorical__Commodity_FRESH FISH, SARDINE, TAMBAN, MEDIUM, 1 KG",0.0003595760417139652
-"categorical__Commodity_COMMON GOURD (UPO), 1 KG",0.0003486412066020354
-"categorical__Commodity_FRESH EGG, DUCK, MEDIUM, 1 PC",0.00034301293667329797
-"categorical__Commodity_FRESH SHRIMP, SUAJE, 1 KG",0.00033510250024839386
-"categorical__Commodity_FRESH SQUID, MEDIUM, 1 KG",0.0003317330069345618
-"categorical__Commodity_FRESH FISH, ROUND SCAD, GALUNGGONG, MEDIUM, 1 KG",0.00029424934043431535
-"categorical__Commodity_ONION RED CREOLE (BERMUDA RED), 1 KG",0.00026111318459472925
-remainder__Quarter,0.00024164448447134247
-"categorical__Commodity_FRESH FISH, CAESIO, DALAGANG-BUKID, MEDIUM, 1 KG",0.0002404421177709847
-categorical__Region_IV-A - CALABARZON,0.0002381515425109017
-"categorical__Commodity_EDIBLE OFFAL, LIVER, CHICKEN, FRESH, 1 KG",0.00020394834886660137
-"categorical__Commodity_FRESH SEAWEEDS, GULAMAN DAGAT, 1 KG",0.00019975820228167703
-"categorical__Commodity_FRESH CARABEEF, PURE MEAT, 1 KG",0.00019917549935584858
-categorical__Area_City of Angeles,0.00016447570245189423
-"categorical__Commodity_FRESH SHRIMP, PUTI, MEDIUM, 1 KG",0.0001526948091977777
-"categorical__Commodity_FRESH FISH, TUNA, YELLOW-FIN (TAMBAKOL), MEDIUM, 1 KG",0.00013849615686912606
-"categorical__Commodity_GINGER, LOOSE, 1 KG",0.0001239681528576924
-"categorical__Commodity_PATOLA, 1 KG",0.00012112968339849094
-"categorical__Commodity_FRESH SHRIMP, PASAYAN, MEDIUM, 1 KG",0.0001183987588852304
-"categorical__Commodity_OKRA, 1 KG",0.0001163191667898445
-categorical__Area_Agusan del Sur,9.154519360087882e-05
-"categorical__Commodity_FRESH FISH, OCEANIC BONITO, TULINGANG PUTI, MEDIUM, 1 KG",8.611221267039324e-05
-"categorical__Commodity_FRESH FISH, TILAPIA, MEDIUM, 1 KG",8.548643154175093e-05
-"categorical__Commodity_ONION, NATIVE, 1 KG",8.474311378504623e-05
-categorical__Region_X - Northern Mindanao,8.304186543190352e-05
-categorical__Area_Sultan Kudarat,8.056583077014746e-05
-"categorical__Commodity_FRESH FISH, DILIS (ANCHOVIES), 1 KG",7.958275918232185e-05
-categorical__Region_II - Cagayan Valley,7.90460703958128e-05
-categorical__Region_VII - Central Visayas,7.647595964373492e-05
-"categorical__Commodity_FRESH SHRIMP, SUAJE (DARK GREEN), MEDIUM, 1 KG",7.54518614807448e-05
-"categorical__Commodity_FRESH EGG, QUAIL, LOOSE, 1 PC",7.251748488218026e-05
-categorical__Region_VIII - Eastern Visayas,7.233716391099577e-05
-categorical__Area_Pampanga,7.016778283700452e-05
-categorical__Area_Bulacan,6.979644736556767e-05
-"categorical__Commodity_GARLIC, NATIVE, 1 KG",6.889795327483113e-05
-"categorical__Commodity_WHOLE CORN GRAIN, YELLOW, 1 KG",6.715091759856066e-05
-categorical__Region_XIII - Caraga,6.200435693764764e-05
-"categorical__Commodity_EDIBLE OFFAL, GIZZARD, CHICKEN, 1 KG",6.183710705814564e-05
-"categorical__Commodity_FRESH FISH, BIG-EYED SCAD, MATAMBAKA, MEDIUM, 1 KG",6.177983659205035e-05
-"categorical__Commodity_GARLIC, IMPORTED, 1 KG",6.0386746631416836e-05
-categorical__Region_XII - SOCCSKSARGEN,5.985066224923375e-05
-categorical__Area_Bataan,5.852144736055797e-05
-categorical__Region_I - Ilocos Region,5.504397299786686e-05
-categorical__Region_MIMAROPA Region,5.4626681294049186e-05
-categorical__Region_BARMM - Bangsamoro Autonomous Region in Muslim Mindanao,5.421207587189724e-05
-"categorical__Commodity_FRESH FISH, NEMIMTERID, BISUGO, MEDIUM, 1 KG",5.395117606597309e-05
-"categorical__Commodity_FRESH FISH, MACKEREL, TANIGUE, 1 KG",5.043916073363848e-05
-categorical__Region_IX - Zamboanga Peninsula,4.695505231986657e-05
-"categorical__Commodity_FRESH FISH, MACKEREL, ANDUHAU, MEDIUM, 1 KG",4.2651136045539406e-05
-"categorical__Commodity_FRESH EGG, CHICKEN, NATIVE, MEDIUM, 1 PC",4.214401593450016e-05
-"categorical__Commodity_FRESH CHICKEN, BREAST, 1 KG",4.0715581898109754e-05
-categorical__Geo_Level_Province/City,4.0616488047556774e-05
-"categorical__Commodity_FRESH FISH, BURAW/BORAO, MEDIUM, 1 KG",3.9242705218594026e-05
-categorical__Area_Batangas,3.872212857524493e-05
-categorical__Region_XI - Davao Region,3.733039787440567e-05
-categorical__Area_III - Central Luzon,3.513164950670802e-05
-categorical__Region_Negros Island Region (NIR),3.49454663434985e-05
-categorical__Area_Surigao del Sur,3.385839257416627e-05
-categorical__Region_V - Bicol Region,3.2501877544067075e-05
-"categorical__Commodity_WHOLE CORN ON THE COB, YELLOW, 1 KG",3.2010523245772347e-05
-categorical__Area_Davao Oriental,3.142185052824859e-05
-"categorical__Commodity_CORN GRITS, YELLOW, 1 KG",3.0912371706611025e-05
-"categorical__Commodity_ONION WHITE (YELLOW GRANEX), 1 KG",3.035381083794584e-05
-categorical__Region_VI - Western Visayas,2.915734927606046e-05
-"categorical__Commodity_FRESH FISH, MACKEREL, HASA-HASA, MEDIUM, 1 KG",2.8815682543145254e-05
-categorical__Region_CAR - Cordillera Administrative Region,2.8482484538300914e-05
-categorical__Area_City of Isabela,2.818029037597797e-05
-categorical__Area_Tarlac,2.755069020953097e-05
-categorical__Geo_Level_Region,2.7340045910109592e-05
-"categorical__Commodity_FRESH CHICKEN, NATIVE, DRESSED, WHOLE, 1 KG",2.6014751631278016e-05
-categorical__Area_Surigao del Norte,2.4676698725363964e-05
-categorical__Area_Ilocos Norte,2.4619223843871254e-05
-"categorical__Commodity_EDIBLE OFFAL, FEET, CHICKEN, 1 KG",2.4258959720288372e-05
-categorical__Area_Lanao del Sur,2.3100706265617535e-05
-categorical__Area_Zambales,2.273318226889277e-05
-categorical__Area_Cavite,2.2021446590033462e-05
-categorical__Area_Sarangani,2.102635302511869e-05
-categorical__Area_Aurora,2.1022832563697115e-05
-"categorical__Commodity_CORN GRITS, WHITE, 1 KG",1.945932765453521e-05
-"categorical__Commodity_FRESH PORK, PORK CHOP, 1 KG",1.9388905223761216e-05
-categorical__Area_Nueva Vizcaya,1.9345324722879488e-05
-categorical__Area_Ilocos Sur,1.9063914200901928e-05
-"categorical__Commodity_FRESH SHRIMP, WHITE, MEDIUM, 1 KG",1.8662189135677814e-05
-categorical__Area_Samar,1.853349796002705e-05
-categorical__Area_II - Cagayan Valley,1.844382715609762e-05
-categorical__Area_Batanes,1.843056762561757e-05
-categorical__Region_NCR - National Capital Region,1.822750740736058e-05
-"categorical__Commodity_FRESH BEEF, BRISKET WITH BONES, 1 KG",1.8194058007853467e-05
-"categorical__Commodity_FRESH SEA SNAILS, 1 KG",1.7884901951745462e-05
-"categorical__Commodity_FRESH FISH, TULOY, MEDIUM, 1 KG",1.705633217513465e-05
-categorical__Area_Oriental Mindoro,1.699018292707565e-05
-"categorical__Commodity_FRESH FISH, PIRIT, MEDIUM, 1 KG",1.6535597389311694e-05
-categorical__Area_Palawan,1.6290859907449894e-05
-categorical__Area_Occidental Mindoro,1.5571152951373992e-05
-categorical__Area_City of Olongapo,1.487104436928692e-05
-categorical__Area_Quezon,1.4677585508399962e-05
-categorical__Area_Misamis Occidental,1.4263610581620798e-05
-"categorical__Commodity_FRESH CHICKEN, LEGS, 1 KG",1.4205208845779755e-05
-"categorical__Commodity_FRESH PORK, PATA, FORE (FRONT), 1 KG",1.411912334333675e-05
-categorical__Area_Basilan,1.4112845791851357e-05
-categorical__Area_City of Cotabato,1.3896550318512593e-05
-categorical__Area_City of Lucena,1.3477299129453388e-05
-"categorical__Commodity_FRESH CHICKEN, WINGS, 1 KG",1.3447411044603658e-05
-categorical__Area_Zamboanga Sibugay,1.3060199390134347e-05
-"categorical__Commodity_FRESH FISH, TALAKITOK (MAMSA), MEDIUM, 1 KG",1.2937466268904065e-05
-"categorical__Commodity_FRESH SHELLS, CLAMS, 1 KG",1.2556902654424442e-05
-categorical__Area_BARMM - Bangsamoro Autonomous Region in Muslim Mindanao,1.2517025573430742e-05
-"categorical__Commodity_FRESH FISH, TAMARONG, 1 KG",1.2486612046024182e-05
-"categorical__Commodity_FRESH CHICKEN, NATIVE, 1 KG",1.2135394570965373e-05
-"categorical__Commodity_FRESH FISH, BARILIS, MEDIUM, 1 KG",1.2001270570215676e-05
-categorical__Area_NCR - National Capital Region,1.1927891744325867e-05
-categorical__Area_IV-A - CALABARZON,1.1592639904266159e-05
-categorical__Area_Philippines,1.1315682686199007e-05
-categorical__Area_Southern Leyte,1.081158050621086e-05
-categorical__Area_MIMAROPA Region,1.037442801186446e-05
-categorical__Area_Camiguin,1.0270766162833116e-05
-categorical__Area_City of Iligan,1.0034036823957126e-05
-categorical__Area_X - Northern Mindanao,9.41201561804825e-06
-"categorical__Commodity_FRESH FISH, CATFISH, HITO, MEDIUM, 1 KG",9.30264555964438e-06
-categorical__Area_XII - SOCCSKSARGEN,9.120251567015955e-06
-categorical__Area_Sorsogon,8.815402835005163e-06
-categorical__Area_Davao del Sur,8.806392723737987e-06
-categorical__Area_Romblon,8.673118027795455e-06
-categorical__Area_I - Ilocos Region,8.593248650114401e-06
-"categorical__Commodity_FRESH FISH, MACKEREL, MANGKO, MEDIUM, 1 KG",8.305172995359519e-06
-categorical__Area_Misamis Oriental,8.191581047840915e-06
-categorical__Area_City of Cagayan De Oro,8.135553184709556e-06
-categorical__Area_City of Puerto Princesa,7.969210342835791e-06
-"categorical__Commodity_FRESH FISH, DALAG, MEDIUM, 1 KG",7.893754927581508e-06
-"categorical__Commodity_FRESH FISH, ALOY/TULINGAN, MEDIUM, 1 KG",7.88168178401506e-06
-categorical__Area_Davao del Norte,7.830030335971936e-06
-"categorical__Commodity_FRESH FISH, TULINGAN (FRIGATE TUNA), MEDIUM, 1 KG",7.331450373277084e-06
-categorical__Area_Biliran,7.030489582948688e-06
-categorical__Area_Zamboanga del Norte,6.904003657967762e-06
-"categorical__Commodity_FRESH FISH, SLIPMOUTH, SAPSAP, MEDIUM, 1 KG",6.873547593521689e-06
-"categorical__Commodity_FRESH FISH, PARROT FISH (MULMOL), MEDIUM, 1 KG",6.823724574670848e-06
-categorical__Area_Dinagat Islands,6.61488580318558e-06
-categorical__Area_Abra,6.561532781635614e-06
-categorical__Area_Benguet,6.473278676719734e-06
-categorical__Area_Cebu,6.463106604072548e-06
-categorical__Area_XIII - Caraga,6.431337408472865e-06
-categorical__Area_XI - Davao Region,6.403799693440014e-06
-categorical__Area_Maguindanao,6.256722617966223e-06
-categorical__Area_Cagayan,6.254400075299818e-06
-categorical__Area_Davao Occidental,6.249431914801117e-06
-categorical__Area_City of Tacloban,6.043243213734803e-06
-categorical__Area_Rizal,5.905997832202094e-06
-"categorical__Commodity_FRESH FISH, SINAGID (DANGIT), MEDIUM, 1 KG",5.885517000308852e-06
-categorical__Area_Albay,5.781734863120567e-06
-categorical__Area_CAR - Cordillera Administrative Region,5.6095525487187615e-06
-"categorical__Commodity_FRESH PORK, SPARE RIBS, 1 KG",5.457242613292475e-06
-categorical__Area_City of Butuan,5.404291114484869e-06
-"categorical__Commodity_WHOLE CORN ON THE COB, WHITE, 1 KG",5.397416669424996e-06
-"categorical__Commodity_FRESH FISH, FLYING FISH (BANGSI), MEDIUM, 1 KG",5.314495789385892e-06
-categorical__Area_Capiz,5.15328609390792e-06
-categorical__Area_Northern Samar,5.1002006880364926e-06
-categorical__Area_Sulu,5.09062972487256e-06
-categorical__Region_Philippines,5.061666065240435e-06
-categorical__Area_IX - Zamboanga Peninsula,5.0266749358094364e-06
-categorical__Area_Laguna,5.013805373145335e-06
-categorical__Area_Aklan,4.956549459800376e-06
-"categorical__Commodity_CORN GRITS, WHITE, #12, 1 KG",4.953560723438404e-06
-"categorical__Commodity_FRESH FISH, SKIPJACK (GULYASAN), MEDIUM, 1 KG",4.848612856551395e-06
-categorical__Area_City of Davao,4.736955063863601e-06
-categorical__Area_City of Mandaue,4.734405885684404e-06
-categorical__Area_VI - Western Visayas,4.47322061558487e-06
-categorical__Area_Zamboanga del Sur,4.394629031083871e-06
-categorical__Area_Guimaras,4.3594141096684856e-06
-categorical__Area_City of Iloilo,4.329261873527024e-06
-categorical__Geo_Level_National,4.3235483061198915e-06
-"categorical__Commodity_FRESH FISH, BUSLOGAN, 1 KG",4.311290368999005e-06
-categorical__Area_Agusan del Norte,4.28692924282627e-06
-categorical__Area_Eastern Samar,4.274064049986065e-06
-"categorical__Commodity_CORN GRITS, CORN NATIVE, 1 KG",4.228594688278916e-06
-categorical__Area_V - Bicol Region,4.1679038760520625e-06
-categorical__Area_Catanduanes,4.04044489566802e-06
-categorical__Area_Masbate,3.99761882056345e-06
-categorical__Area_City of Cebu,3.9857220590023415e-06
-categorical__Area_Antique,3.921474670372687e-06
-categorical__Area_Isabela,3.8106033201652787e-06
-categorical__Area_South Cotabato,3.8061791017249183e-06
-categorical__Area_City of Baguio,3.7858410674041785e-06
-"categorical__Commodity_GARLIC, LOCAL, 1 KG",3.7558307440077917e-06
-categorical__Area_Negros Occidental,3.7347360095025286e-06
-categorical__Area_City of General Santos,3.718306944664477e-06
-"categorical__Commodity_FRESH CARABEEF, MEAT WITH BONES, 1 KG",3.70375302199107e-06
-categorical__Area_Zamboanga City,3.5824846824192073e-06
-"categorical__Commodity_FRESH FISH, SNAPPER, MAYA-MAYA, MEDIUM, 1 KG",3.5682160092952803e-06
-categorical__Area_Bohol,3.4862303006925976e-06
-categorical__Area_Nueva Ecija,3.406595777198127e-06
-categorical__Area_City of Lapu-lapu,3.3560208716848674e-06
-categorical__Area_Pangasinan,3.3421139954055727e-06
-"categorical__Commodity_FRESH SHRIMP, ACETES, MEDIUM, 1 KG",3.0348028420718806e-06
-categorical__Area_Cotabato (North Cotabato),3.0338305061454482e-06
-categorical__Area_VIII - Eastern Visayas,3.0001176588141983e-06
-categorical__Area_Leyte,2.9415869541241503e-06
-categorical__Area_VII - Central Visayas,2.8631862084239916e-06
-categorical__Area_Camarines Sur,2.8455632103577855e-06
-categorical__Area_La Union,2.7066080274336598e-06
-categorical__Area_Camarines Norte,2.6926221133865667e-06
-categorical__Area_Bukidnon,2.6810583535468157e-06
-"categorical__Commodity_EDIBLE OFFAL, TRIPE (TUWALYA), BEEF, 1 KG",2.602811890945765e-06
-categorical__Area_Davao de Oro (Compostela Valley),2.5502454198608547e-06
-categorical__Area_Negros Oriental,2.37696770243356e-06
-categorical__Area_Iloilo,2.3757102530094734e-06
-"categorical__Commodity_FRESH CHICKEN, WHOLE, DRESSED, BOUNTY FRESH, 1 KG",2.350092659740315e-06
-categorical__Area_Negros Island Region (NIR),2.232484871460081e-06
-"categorical__Commodity_FRESH FISH, LAGAO, MEDIUM, 1 KG",2.126316939760798e-06
-categorical__Area_Apayao,1.9989565027241173e-06
-categorical__Area_Lanao del Norte,1.9431193984483836e-06
-categorical__Area_Tawi-Tawi,1.9015462616271734e-06
-categorical__Area_Marinduque,1.8867907793601027e-06
-"categorical__Commodity_FRESH FISH, FLYING FISH (BARUNGOY), MEDIUM, 1 KG",1.6442423106274518e-06
-categorical__Area_City of Bacolod,1.5514650482042471e-06
-"categorical__Commodity_EDIBLE OFFAL, GIZZARD, MAGNOLIA, CHICKEN, 1 KG",1.4710432359112484e-06
-"categorical__Commodity_FRESH FISH, SHORT MACKEREL (HASA HASA/KABAYAS/KABALYAS), MEDIUM, 1 KG",1.4397956384785287e-06
-"categorical__Commodity_CORN GRITS, LOOSE, 1 KG",1.4346031386579442e-06
-categorical__Area_Siquijor,1.3895003431377327e-06
-"categorical__Commodity_FRESH FISH, BUDBURON, SMALL, 1 KG",1.2689502846657329e-06
-"categorical__Commodity_FRESH SEAWEEDS, LATO, 1 KG",1.2293738288065701e-06
-categorical__Area_Ifugao,1.126590846383533e-06
-"categorical__Commodity_FRESH FISH, BUDBURON, MEDIUM, 1 KG",1.1137799803117916e-06
-categorical__Area_Mountain Province,1.0592105631554998e-06
-categorical__Area_Quirino,1.0388319130529615e-06
-categorical__Area_Kalinga,9.307691821052137e-07
-"categorical__Commodity_FRESH FISH, BARILISION, MEDIUM, 1 KG",8.424070142811755e-07
-"categorical__Commodity_FRESH FISH, BUROT, MEDIUM, 1 KG",8.369848417040959e-07
-"categorical__Commodity_WHOLE CORN ON THE COB, NATIVE, 1 KG",8.068044476093968e-07
-"categorical__Commodity_FRESH FISH, GUTOB, MEDIUM, 1 KG",7.212454245851469e-07
-"categorical__Commodity_CORN GRITS, WHITE, #10, 1 KG",6.04950509808263e-07
-"categorical__Commodity_FRESH SQUID, LOKOS, MEDIUM, 1 KG",5.974209505342731e-07
+remainder__Price_Lag_1,0.15957848658673057
+remainder__Price_Rolling_Mean_6,0.14036769549090833
+remainder__Price_Rolling_Mean_12,0.12977448315028015
+remainder__Price_Rolling_Mean_3,0.12474000617707061
+remainder__Price_Lag_6,0.10972282156405383
+remainder__Price_Lag_3,0.1003880462680301
+remainder__Price_Lag_12,0.07757977002117383
+categorical__Category_Cereals,0.020963996965243096
+categorical__Category_Fruit and Vegetables,0.02078518773318883
+categorical__Category_Livestock,0.015197681363956796
+categorical__Category_Fish,0.014265713156435645
+remainder__Price_Volatility_3m,0.012961930774965755
+"categorical__Commodity_FRESH SHRIMP, SUGPO, MEDIUM, 1 KG",0.012588630963550647
+"categorical__Commodity_FRESH CRABS, ALIMANGO, MEDIUM, 1 KG",0.009148411419127781
+remainder__Price_Change,0.007449179652240444
+"categorical__Commodity_FRESH EGG, CHICKEN, MEDIUM, 1 PC",0.0038125527045144133
+remainder__Price_Change_Percent,0.0034626628796148922
+"categorical__Commodity_FRESH BEEF, PURE MEAT, 1 KG",0.0028404668254916983
+"categorical__Commodity_FRESH SHRIMP, SUAJE, MEDIUM, 1 KG",0.001750826410089194
+categorical__Category_Poultry,0.0017503173041694333
+"categorical__Commodity_RICE, WELL-MILLED, 1 KG",0.0015834669832228273
+"categorical__Commodity_FRESH CRABS, ALIMASAG, MEDIUM, 1 KG",0.0015338119946401657
+"categorical__Commodity_SQUASH, 1 KG",0.0014498335173307808
+"categorical__Commodity_CUCUMBER (PIPINO), 1 KG",0.0014314387537297819
+"categorical__Commodity_FRESH PORK, KASIM, 1 KG",0.001391081660037622
+categorical__Category_Condiments,0.001380000343824863
+"categorical__Commodity_CHAYOTE, 1 KG",0.0012156461919834705
+"categorical__Commodity_FRESH PORK, LIEMPO, 1 KG",0.0011088091418321258
+"categorical__Commodity_FRESH BEEF, MEAT WITH BONES, 1 KG",0.0010549115206985506
+remainder__Year,0.0009379947934345864
+categorical__Region_III - Central Luzon,0.0007877399963818323
+"categorical__Commodity_FRESH PORK, MEAT WITH BONES, 1 KG",0.0007260358052735758
+"categorical__Commodity_FRESH FISH, MILKFISH, BANGUS, MEDIUM, 1 KG",0.0007099808752121746
+"categorical__Commodity_EDIBLE OFFAL, LIVER, PORK, 1 KG",0.0007000510007970869
+"categorical__Commodity_FRESH SQUID, MEDIUM, 1 KG",0.0006793002841294076
+"categorical__Commodity_RICE, SPECIAL, 1 KG",0.0006547658725356937
+"categorical__Commodity_FRESH FISH, GROUPER, LAPU-LAPU, MEDIUM, 1 KG",0.0006374348251654869
+"categorical__Commodity_FRESH CHICKEN, FULLY DRESSED, BROILER, 1 KG",0.0006309363361412503
+"categorical__Commodity_EGGPLANT, LONG, PURPLE, 1 KG",0.000582036999001926
+"categorical__Commodity_BITTER GOURD (AMPALAYA), FRUIT, 1 KG",0.0005428876897594801
+"categorical__Commodity_ONION RED CREOLE (BERMUDA RED), 1 KG",0.0005073532302155656
+remainder__Month,0.0004910285590388366
+"categorical__Commodity_RICE, REGULAR-MILLED, 1 KG",0.0004787521955022156
+"categorical__Commodity_FRESH FISH, ROUND SCAD, GALUNGGONG, MEDIUM, 1 KG",0.00045215078051096344
+"categorical__Commodity_COMMON GOURD (UPO), 1 KG",0.00035810564257432437
+"categorical__Commodity_TOMATO, 1 KG",0.000319879868406895
+"categorical__Commodity_FRESH SHRIMP, PUTI, MEDIUM, 1 KG",0.00028929297628361224
+"categorical__Commodity_EDIBLE OFFAL, LIVER, CHICKEN, FRESH, 1 KG",0.00028263578376681007
+remainder__Quarter,0.00028068963257785634
+"categorical__Commodity_FRESH FISH, SARDINE, TAMBAN, MEDIUM, 1 KG",0.0002798239651854131
+"categorical__Commodity_FRESH SHRIMP, SUAJE, 1 KG",0.00027686773692022154
+"categorical__Commodity_FRESH CARABEEF, PURE MEAT, 1 KG",0.0002705215792010239
+"categorical__Commodity_GINGER, LOOSE, 1 KG",0.00026875115008473437
+"categorical__Commodity_OKRA, 1 KG",0.00020985664816134859
+"categorical__Commodity_EDIBLE OFFAL, GIZZARD, CHICKEN, 1 KG",0.00020902925634123045
+"categorical__Commodity_FRESH FISH, OCEANIC BONITO, TULINGANG PUTI, MEDIUM, 1 KG",0.00020637090041768572
+"categorical__Commodity_WHOLE CORN ON THE COB, SWEET CORN, 1 KG",0.00020448719710622953
+"categorical__Commodity_FRESH FISH, BIG-EYED SCAD, MATAMBAKA, MEDIUM, 1 KG",0.00018306654581009884
+categorical__Region_IV-A - CALABARZON,0.00018158188380122876
+categorical__Area_City of Angeles,0.0001738624769247583
+"categorical__Commodity_FRESH FISH, TILAPIA, MEDIUM, 1 KG",0.00015564114225769077
+"categorical__Commodity_FRESH EGG, QUAIL, LOOSE, 1 PC",0.00014652173099178781
+categorical__Region_X - Northern Mindanao,0.00014481799666992304
+"categorical__Commodity_CORN GRITS, WHITE, 1 KG",0.00014179555337020074
+"categorical__Commodity_FRESH SHELLS, TAHONG, 1 KG",0.0001375158253292224
+categorical__Area_Pampanga,0.00012026230449250437
+"categorical__Commodity_FRESH FISH, TUNA, YELLOW-FIN (TAMBAKOL), MEDIUM, 1 KG",0.0001197227584314536
+"categorical__Commodity_FRESH FISH, DILIS (ANCHOVIES), 1 KG",0.00011685038211762715
+"categorical__Commodity_FRESH EGG, DUCK, MEDIUM, 1 PC",0.00011298655437772782
+"categorical__Commodity_FRESH FISH, CAESIO, DALAGANG-BUKID, MEDIUM, 1 KG",0.00011067969555192159
+"categorical__Commodity_WHOLE CORN ON THE COB, WHITE, 1 KG",0.00010859289773779517
+"categorical__Commodity_FRESH SEAWEEDS, GULAMAN DAGAT, 1 KG",0.00010800584683947554
+"categorical__Commodity_ONION, NATIVE, 1 KG",0.0001024895881195157
+categorical__Region_VIII - Eastern Visayas,0.00010037295986045745
+"categorical__Commodity_WHOLE CORN GRAIN, YELLOW, 1 KG",9.806801874484012e-05
+"categorical__Commodity_GARLIC, IMPORTED, 1 KG",9.634003391111598e-05
+"categorical__Commodity_PATOLA, 1 KG",9.404901161202136e-05
+categorical__Area_Bulacan,8.847494819543663e-05
+categorical__Region_II - Cagayan Valley,8.480231459380987e-05
+"categorical__Commodity_GARLIC, NATIVE, 1 KG",8.208242093754845e-05
+"categorical__Commodity_FRESH CHICKEN, BREAST, 1 KG",7.400018217846846e-05
+categorical__Area_Bataan,7.186861872038337e-05
+categorical__Region_XIII - Caraga,6.890288240061196e-05
+categorical__Area_Sultan Kudarat,6.876860393990766e-05
+"categorical__Commodity_FRESH EGG, CHICKEN, NATIVE, MEDIUM, 1 PC",6.66620768482958e-05
+categorical__Region_VII - Central Visayas,6.52813983564631e-05
+"categorical__Commodity_FRESH FISH, NEMIMTERID, BISUGO, MEDIUM, 1 KG",6.412849495564414e-05
+categorical__Area_Cavite,6.222276860556243e-05
+"categorical__Commodity_CORN GRITS, WHITE, #12, 1 KG",5.7906820107131406e-05
+categorical__Region_MIMAROPA Region,5.763575642385961e-05
+categorical__Region_XII - SOCCSKSARGEN,5.5210439793915155e-05
+"categorical__Commodity_WHOLE CORN ON THE COB, YELLOW, 1 KG",5.166372859493484e-05
+categorical__Region_Negros Island Region (NIR),4.884383037648217e-05
+categorical__Area_NCR - National Capital Region,4.556836654268548e-05
+"categorical__Commodity_CORN GRITS, YELLOW, 1 KG",4.545574020859443e-05
+categorical__Region_I - Ilocos Region,4.4734729705500216e-05
+"categorical__Commodity_FRESH SHRIMP, PASAYAN, MEDIUM, 1 KG",4.470494555129748e-05
+categorical__Region_V - Bicol Region,4.416046320840994e-05
+categorical__Region_XI - Davao Region,4.2661831476935186e-05
+categorical__Region_CAR - Cordillera Administrative Region,4.2357179225236555e-05
+categorical__Region_BARMM - Bangsamoro Autonomous Region in Muslim Mindanao,4.058945006309547e-05
+categorical__Geo_Level_Province/City,4.0502635927550595e-05
+"categorical__Commodity_FRESH SHELLS, CLAMS, 1 KG",4.001963127122595e-05
+categorical__Region_IX - Zamboanga Peninsula,3.961972163849549e-05
+categorical__Area_Agusan del Sur,3.933550908639629e-05
+categorical__Region_VI - Western Visayas,3.9193813503949096e-05
+"categorical__Commodity_FRESH FISH, MACKEREL, TANIGUE, 1 KG",3.911248752067165e-05
+"categorical__Commodity_FRESH BEEF, BRISKET WITH BONES, 1 KG",3.9007531340304926e-05
+categorical__Area_Aurora,3.8712259546029415e-05
+"categorical__Commodity_FRESH PORK, PORK CHOP, 1 KG",3.599991629304515e-05
+categorical__Area_Davao Oriental,3.3413815229665905e-05
+categorical__Area_Batangas,3.2473564274363094e-05
+"categorical__Commodity_FRESH CHICKEN, WINGS, 1 KG",3.106660105176451e-05
+categorical__Geo_Level_Region,3.0233752589972512e-05
+"categorical__Commodity_FRESH FISH, MACKEREL, ANDUHAU, MEDIUM, 1 KG",3.019594475197843e-05
+categorical__Area_Tarlac,2.8569471575621282e-05
+categorical__Area_Surigao del Norte,2.6732465580324132e-05
+"categorical__Commodity_ONION WHITE (YELLOW GRANEX), 1 KG",2.632515200830671e-05
+categorical__Area_Batanes,2.594340412973309e-05
+categorical__Area_City of Cotabato,2.2431483235083e-05
+"categorical__Commodity_FRESH CHICKEN, NATIVE, 1 KG",2.0690836119116373e-05
+categorical__Area_IV-A - CALABARZON,2.022638795764357e-05
+"categorical__Commodity_FRESH FISH, MACKEREL, MANGKO, MEDIUM, 1 KG",1.9794618086961675e-05
+categorical__Area_Zambales,1.9758195829250883e-05
+"categorical__Commodity_FRESH CARABEEF, MEAT WITH BONES, 1 KG",1.9408499609521734e-05
+categorical__Area_Oriental Mindoro,1.939423746060183e-05
+categorical__Area_City of Isabela,1.9181170765762945e-05
+categorical__Area_Quezon,1.897626553815656e-05
+categorical__Area_II - Cagayan Valley,1.8709900049280613e-05
+"categorical__Commodity_FRESH FISH, PARROT FISH (MULMOL), MEDIUM, 1 KG",1.787161939157676e-05
+"categorical__Commodity_FRESH FISH, BURAW/BORAO, MEDIUM, 1 KG",1.770632783686758e-05
+"categorical__Commodity_FRESH FISH, DALAG, MEDIUM, 1 KG",1.5844591704226827e-05
+categorical__Area_Laguna,1.530896082836657e-05
+"categorical__Commodity_FRESH FISH, MACKEREL, HASA-HASA, MEDIUM, 1 KG",1.4990022728611394e-05
+categorical__Area_City of Olongapo,1.447286750656112e-05
+categorical__Area_Ilocos Sur,1.4407033921768702e-05
+"categorical__Commodity_FRESH PORK, SPARE RIBS, 1 KG",1.4189914717708644e-05
+categorical__Area_XII - SOCCSKSARGEN,1.417411519103135e-05
+"categorical__Commodity_EDIBLE OFFAL, FEET, CHICKEN, 1 KG",1.4044616638549026e-05
+categorical__Area_Zamboanga Sibugay,1.3799030538277288e-05
+categorical__Area_Lanao del Sur,1.3433289615567175e-05
+"categorical__Commodity_FRESH CHICKEN, NATIVE, DRESSED, WHOLE, 1 KG",1.3261778915436959e-05
+categorical__Area_Surigao del Sur,1.3228823453132392e-05
+"categorical__Commodity_GARLIC, LOCAL, 1 KG",1.3205209708699743e-05
+categorical__Area_Camiguin,1.2791344222562206e-05
+categorical__Area_I - Ilocos Region,1.2717913684883251e-05
+categorical__Area_City of Lucena,1.2558984520900835e-05
+categorical__Area_Ilocos Norte,1.2453076916351464e-05
+"categorical__Commodity_FRESH SHRIMP, WHITE, MEDIUM, 1 KG",1.2238404318819192e-05
+"categorical__Commodity_FRESH FISH, TALAKITOK (MAMSA), MEDIUM, 1 KG",1.2205803870702196e-05
+categorical__Region_NCR - National Capital Region,1.1771894363147124e-05
+categorical__Area_Davao del Sur,1.1700309042633154e-05
+categorical__Area_IX - Zamboanga Peninsula,1.1684786066013638e-05
+"categorical__Commodity_FRESH PORK, PATA, FORE (FRONT), 1 KG",1.1652441797519966e-05
+categorical__Area_Palawan,1.1541078406172661e-05
+categorical__Area_III - Central Luzon,1.1484615192133305e-05
+categorical__Area_Biliran,1.1466382795268978e-05
+categorical__Area_Nueva Vizcaya,1.1285602965077476e-05
+"categorical__Commodity_FRESH FISH, BARILIS, MEDIUM, 1 KG",1.1149691219751066e-05
+categorical__Area_Romblon,1.1078062411256133e-05
+categorical__Area_Cebu,1.070606676697322e-05
+categorical__Area_Davao Occidental,1.0575943885645418e-05
+categorical__Area_Sarangani,1.0520175428412378e-05
+categorical__Area_Ifugao,1.037301836145538e-05
+categorical__Area_Sulu,1.024850013502418e-05
+categorical__Area_City of Cagayan De Oro,9.696575049342013e-06
+categorical__Area_MIMAROPA Region,9.471148099571846e-06
+categorical__Area_City of Puerto Princesa,9.381874603647735e-06
+categorical__Area_X - Northern Mindanao,9.2214255992468e-06
+categorical__Area_Tawi-Tawi,9.216233947408959e-06
+categorical__Area_City of Mandaue,9.12993373995049e-06
+categorical__Area_BARMM - Bangsamoro Autonomous Region in Muslim Mindanao,9.044347991746308e-06
+categorical__Area_Zamboanga City,8.887173349235616e-06
+categorical__Area_Occidental Mindoro,8.884728090718734e-06
+"categorical__Commodity_FRESH FISH, TULINGAN (FRIGATE TUNA), MEDIUM, 1 KG",8.797502586986494e-06
+categorical__Area_Sorsogon,8.542237811614282e-06
+categorical__Area_Eastern Samar,8.412675781593e-06
+categorical__Area_Isabela,8.402060822244075e-06
+"categorical__Commodity_FRESH FISH, TAMARONG, 1 KG",8.328204039284338e-06
+categorical__Area_Samar,8.281687952689037e-06
+categorical__Area_Misamis Occidental,8.037604177014719e-06
+categorical__Area_Misamis Oriental,7.761109062589545e-06
+categorical__Area_Masbate,7.74419367964736e-06
+categorical__Area_Southern Leyte,7.739973242855456e-06
+categorical__Area_Maguindanao,7.682605155731936e-06
+categorical__Area_Antique,7.57645653037821e-06
+categorical__Area_City of Iligan,7.558780625091604e-06
+categorical__Area_Aklan,7.522034844276502e-06
+"categorical__Commodity_FRESH FISH, SLIPMOUTH, SAPSAP, MEDIUM, 1 KG",7.2927081007186505e-06
+categorical__Area_XIII - Caraga,7.291398962563099e-06
+categorical__Area_Zamboanga del Norte,7.274264033696587e-06
+"categorical__Commodity_FRESH FISH, CATFISH, HITO, MEDIUM, 1 KG",7.208096403505086e-06
+"categorical__Commodity_FRESH FISH, PIRIT, MEDIUM, 1 KG",7.195679658147649e-06
+categorical__Area_City of Butuan,7.018734552846651e-06
+categorical__Area_City of Davao,6.93380570305121e-06
+categorical__Area_Cagayan,6.489020038800217e-06
+"categorical__Commodity_FRESH FISH, FLYING FISH (BANGSI), MEDIUM, 1 KG",6.25689877427251e-06
+categorical__Area_Abra,6.2291637408173095e-06
+categorical__Area_XI - Davao Region,6.2288090426692085e-06
+categorical__Area_City of Cebu,6.19417431714218e-06
+categorical__Area_Zamboanga del Sur,6.010040802077732e-06
+categorical__Area_Albay,5.873466111746151e-06
+categorical__Area_VIII - Eastern Visayas,5.840672271267679e-06
+categorical__Area_Negros Island Region (NIR),5.551544423385407e-06
+categorical__Area_Negros Oriental,5.409525893060313e-06
+categorical__Area_La Union,5.373272535072825e-06
+categorical__Area_Camarines Sur,5.350085988412375e-06
+categorical__Area_CAR - Cordillera Administrative Region,5.3046480765166294e-06
+categorical__Area_Benguet,5.274607080304795e-06
+categorical__Area_City of Iloilo,5.02850584834891e-06
+categorical__Area_Capiz,5.028169053347171e-06
+categorical__Area_Northern Samar,5.0169700552652915e-06
+"categorical__Commodity_FRESH FISH, TULOY, MEDIUM, 1 KG",4.9817958056443196e-06
+"categorical__Commodity_FRESH SEA SNAILS, 1 KG",4.881744518854075e-06
+categorical__Area_City of Lapu-lapu,4.7026915905490045e-06
+"categorical__Commodity_FRESH FISH, ALOY/TULINGAN, MEDIUM, 1 KG",4.542569665261622e-06
+categorical__Area_V - Bicol Region,4.43873999625534e-06
+categorical__Area_South Cotabato,4.436874881022016e-06
+"categorical__Commodity_FRESH FISH, SINAGID (DANGIT), MEDIUM, 1 KG",4.391257514240496e-06
+categorical__Area_Marinduque,4.357203647854346e-06
+categorical__Area_Catanduanes,4.2928945438511845e-06
+categorical__Area_Davao de Oro (Compostela Valley),4.216827248380896e-06
+categorical__Area_City of Tacloban,4.186952841295087e-06
+categorical__Area_City of Baguio,4.172845440780661e-06
+categorical__Area_Camarines Norte,4.1068645032676905e-06
+categorical__Area_VII - Central Visayas,4.057123770604896e-06
+"categorical__Commodity_WHOLE CORN ON THE COB, NATIVE, 1 KG",4.056223636888586e-06
+categorical__Area_VI - Western Visayas,3.95323922581747e-06
+"categorical__Commodity_FRESH FISH, SNAPPER, MAYA-MAYA, MEDIUM, 1 KG",3.778403672093322e-06
+categorical__Area_Rizal,3.750689143500965e-06
+"categorical__Commodity_FRESH SHRIMP, ACETES, MEDIUM, 1 KG",3.673882029839181e-06
+categorical__Area_Agusan del Norte,3.260012960347417e-06
+categorical__Area_Nueva Ecija,3.218391540327712e-06
+categorical__Area_Dinagat Islands,3.151748959782991e-06
+categorical__Area_Pangasinan,3.125821009387247e-06
+categorical__Area_Bohol,3.0181608022000527e-06
+categorical__Area_Quirino,2.9169848064597283e-06
+categorical__Area_Guimaras,2.7501412818809984e-06
+categorical__Area_Leyte,2.6897555356208652e-06
+categorical__Area_Lanao del Norte,2.6757060814908065e-06
+categorical__Area_Siquijor,2.666963554278837e-06
+categorical__Area_Negros Occidental,2.6639552587318923e-06
+categorical__Area_Basilan,2.6256516266657605e-06
+categorical__Area_Cotabato (North Cotabato),2.4327998920372977e-06
+categorical__Area_Apayao,2.3776960108604485e-06
+categorical__Area_Iloilo,2.3466953140055054e-06
+categorical__Area_Davao del Norte,2.3114072077914134e-06
+"categorical__Commodity_FRESH SEAWEEDS, LATO, 1 KG",2.2471570506110844e-06
+"categorical__Commodity_FRESH CHICKEN, LEGS, 1 KG",2.105224340384827e-06
+categorical__Area_City of Bacolod,2.0116655507298577e-06
+"categorical__Commodity_FRESH SHRIMP, SUAJE (DARK GREEN), MEDIUM, 1 KG",1.960344731257588e-06
+"categorical__Commodity_EDIBLE OFFAL, TRIPE (TUWALYA), BEEF, 1 KG",1.947468667066246e-06
+"categorical__Commodity_FRESH FISH, FLYING FISH (BARUNGOY), MEDIUM, 1 KG",1.8737042425233578e-06
+categorical__Area_Bukidnon,1.8111687055073242e-06
+categorical__Area_Kalinga,1.6983000707112194e-06
+"categorical__Commodity_FRESH FISH, BUDBURON, SMALL, 1 KG",1.4711268747868145e-06
+categorical__Area_Mountain Province,1.4065154296031554e-06
+"categorical__Commodity_FRESH FISH, SKIPJACK (GULYASAN), MEDIUM, 1 KG",1.3884604870284904e-06
+"categorical__Commodity_FRESH FISH, SHORT MACKEREL (HASA HASA/KABAYAS/KABALYAS), MEDIUM, 1 KG",1.3706140200344561e-06
+"categorical__Commodity_FRESH FISH, BUSLOGAN, 1 KG",1.1644865927772212e-06
+"categorical__Commodity_FRESH FISH, GUTOB, MEDIUM, 1 KG",1.0469249981065844e-06
+"categorical__Commodity_CORN GRITS, WHITE, #10, 1 KG",1.020954532666008e-06
+"categorical__Commodity_FRESH FISH, BUDBURON, MEDIUM, 1 KG",1.0075552883712115e-06
+"categorical__Commodity_FRESH FISH, BARILISION, MEDIUM, 1 KG",9.510862710375363e-07
+categorical__Area_City of General Santos,8.243770457610705e-07
+"categorical__Commodity_FRESH FISH, BUROT, MEDIUM, 1 KG",8.14180719421959e-07
+"categorical__Commodity_FRESH CHICKEN, WHOLE, DRESSED, BOUNTY FRESH, 1 KG",7.475723282411321e-07
+"categorical__Commodity_FRESH SQUID, LOKOS, MEDIUM, 1 KG",7.430684549066313e-07
+"categorical__Commodity_FRESH FISH, LAGAO, MEDIUM, 1 KG",7.34718115415372e-07
+"categorical__Commodity_EDIBLE OFFAL, GIZZARD, MAGNOLIA, CHICKEN, 1 KG",4.593074408558342e-07
+"categorical__Commodity_CORN GRITS, LOOSE, 1 KG",2.53611841337704e-07
+"categorical__Commodity_CORN GRITS, CORN NATIVE, 1 KG",2.2995169959333448e-08
