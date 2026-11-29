@@ -224,6 +224,8 @@ The selected XGBoost model was further analyzed through prediction comparisons a
 
 ![Model Comparison - R-squared](reports/figures/model_comparison_r_squared.png)
 
+![Predicted Price vs Actual Price (XGBoost)](reports/figures/xgboost_vs_actual_prices.png)
+
 The results demonstrate that XGBoost effectively captures historical food price patterns and provides accurate forecasts across different commodity and geographic combinations.
 
 ---
